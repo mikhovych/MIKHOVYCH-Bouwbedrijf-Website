@@ -14,13 +14,8 @@ p,li{color:#c9c9c9}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px;flex-wrap:wrap}
 .back{color:#b5b5b5;text-decoration:none}
 .back:hover{color:#fff}
-.lg{display:flex;gap:6px}
-.lg button{font:inherit;font-size:.85rem;color:#b5b5b5;background:transparent;border:1px solid #3a3a3a;border-radius:999px;padding:4px 12px;cursor:pointer}
-.lg button:hover{color:#fff;border-color:#666}
-.lg button[aria-pressed="true"]{color:#0f0f0f;background:#fff;border-color:#fff}
 </style></head><body><main>
-<div class="top"><a class="back" href="./" data-t="back">&larr; Terug naar de website</a>
-<div class="lg" role="group" aria-label="Language"><button type="button" data-l="nl">NL</button><button type="button" data-l="en">EN</button><button type="button" data-l="uk">UK</button><button type="button" data-l="ru">RU</button></div></div>
+<div class="top"><a class="back" href="./" data-t="back">&larr; Terug naar de website</a></div>
 <h1 data-t="h1">Privacybeleid</h1>
 <p data-t="upd">Laatst bijgewerkt: 3 december 2026</p>
 
@@ -64,12 +59,10 @@ p,li{color:#c9c9c9}
     document.documentElement.lang=l;
     document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.getAttribute('data-t')];if(v!=null)e.innerHTML=v});
     document.title=d.title;
-    document.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
   }
   var s='nl';try{s=localStorage.getItem('lang')||'nl'}catch(e){}
   if(!T[s])s='nl';
   apply(s);
-  document.querySelectorAll('.lg button').forEach(function(b){b.addEventListener('click',function(){try{localStorage.setItem('lang',b.dataset.l)}catch(e){};apply(b.dataset.l)})});
 })();
 </script>
 </body></html>
