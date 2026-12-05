@@ -11,40 +11,65 @@ a{color:#fff}
 h1{font-size:2rem;margin:0 0 8px}
 h2{font-size:1.2rem;margin:36px 0 8px}
 p,li{color:#c9c9c9}
-.back{display:inline-block;margin-bottom:28px;color:#b5b5b5;text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.back{color:#b5b5b5;text-decoration:none}
 .back:hover{color:#fff}
+.lg{display:flex;gap:6px}
+.lg button{font:inherit;font-size:.85rem;color:#b5b5b5;background:transparent;border:1px solid #3a3a3a;border-radius:999px;padding:4px 12px;cursor:pointer}
+.lg button:hover{color:#fff;border-color:#666}
+.lg button[aria-pressed="true"]{color:#0f0f0f;background:#fff;border-color:#fff}
 </style></head><body><main>
-<a class="back" href="./">&larr; Terug naar de website</a>
-<h1>Privacybeleid</h1>
-<p>Laatst bijgewerkt: 3 december 2026</p>
+<div class="top"><a class="back" href="./" data-t="back">&larr; Terug naar de website</a>
+<div class="lg" role="group" aria-label="Language"><button type="button" data-l="nl">NL</button><button type="button" data-l="en">EN</button><button type="button" data-l="uk">UK</button><button type="button" data-l="ru">RU</button></div></div>
+<h1 data-t="h1">Privacybeleid</h1>
+<p data-t="upd">Laatst bijgewerkt: 3 december 2026</p>
 
-<h2>Wie wij zijn</h2>
-<p>MIKHOVYCH Bouwbedrijf, KVK-nummer 99874083, BTW-nummer NL005418110B50. E-mail: <a href="mailto:info@mikhovych.nl">info@mikhovych.nl</a>, telefoon: <a href="tel:+31616097108">+31 6 16 09 71 08</a>.</p>
+<h2 data-t="h_who">Wie wij zijn</h2>
+<p data-t="p_who">MIKHOVYCH Bouwbedrijf, KVK-nummer 99874083, BTW-nummer NL005418110B50. E-mail: <a href="mailto:info@mikhovych.nl">info@mikhovych.nl</a>, telefoon: <a href="tel:+31616097108">+31 6 16 09 71 08</a>.</p>
 
-<h2>Welke gegevens verwerken wij?</h2>
-<p>Onze website heeft geen formulieren, geen inlogmogelijkheid en gebruikt geen advertentie- of trackingcookies. Wij verwerken alleen gegevens die u zelf aan ons geeft wanneer u contact opneemt per telefoon, e-mail of WhatsApp, zoals uw naam, telefoonnummer, e-mailadres, adres van het project en de inhoud van uw bericht.</p>
+<h2 data-t="h_data">Welke gegevens verwerken wij?</h2>
+<p data-t="p_data">Onze website heeft geen formulieren, geen inlogmogelijkheid en gebruikt geen advertentie- of trackingcookies. Wij verwerken alleen gegevens die u zelf aan ons geeft wanneer u contact opneemt per telefoon, e-mail of WhatsApp, zoals uw naam, telefoonnummer, e-mailadres, adres van het project en de inhoud van uw bericht.</p>
 
-<h2>Waarvoor gebruiken wij uw gegevens?</h2>
+<h2 data-t="h_use">Waarvoor gebruiken wij uw gegevens?</h2>
 <ul>
-<li>Om uw vraag te beantwoorden en een afspraak te maken.</li>
-<li>Om een offerte op te stellen en het werk uit te voeren.</li>
-<li>Om onze administratie te voeren en aan wettelijke verplichtingen te voldoen.</li>
+<li data-t="l1">Om uw vraag te beantwoorden en een afspraak te maken.</li>
+<li data-t="l2">Om een offerte op te stellen en het werk uit te voeren.</li>
+<li data-t="l3">Om onze administratie te voeren en aan wettelijke verplichtingen te voldoen.</li>
 </ul>
-<p>De grondslag is het uitvoeren van een overeenkomst of het beantwoorden van uw verzoek om een offerte, en ons gerechtvaardigd belang om zakelijk te communiceren.</p>
+<p data-t="p_basis">De grondslag is het uitvoeren van een overeenkomst of het beantwoorden van uw verzoek om een offerte, en ons gerechtvaardigd belang om zakelijk te communiceren.</p>
 
-<h2>Gegevens op de website</h2>
+<h2 data-t="h_site">Gegevens op de website</h2>
 <ul>
-<li><b>Taalkeuze.</b> Uw gekozen taal slaan wij alleen op in uw eigen browser (localStorage), zodat de website uw keuze onthoudt. Deze informatie verlaat uw apparaat niet.</li>
-<li><b>Lettertypen.</b> De website laadt lettertypen van Google Fonts. Daarbij kan uw IP-adres aan Google worden doorgegeven.</li>
-<li><b>Hosting.</b> Onze hostingpartij kan technische gegevens zoals uw IP-adres tijdelijk in serverlogs bewaren voor beveiliging en beheer.</li>
+<li data-t="s1"><b>Taalkeuze.</b> Uw gekozen taal slaan wij alleen op in uw eigen browser (localStorage), zodat de website uw keuze onthoudt. Deze informatie verlaat uw apparaat niet.</li>
+<li data-t="s2"><b>Lettertypen.</b> De website laadt lettertypen van Google Fonts. Daarbij kan uw IP-adres aan Google worden doorgegeven.</li>
+<li data-t="s3"><b>Hosting.</b> Onze hostingpartij kan technische gegevens zoals uw IP-adres tijdelijk in serverlogs bewaren voor beveiliging en beheer.</li>
 </ul>
 
-<h2>Delen met anderen</h2>
-<p>Wij verkopen uw gegevens niet. Wij delen ze alleen met partijen die wij nodig hebben om onze dienst te leveren, zoals onze e-mailaanbieder en, indien nodig, onze boekhouder. Berichten via WhatsApp lopen via WhatsApp (Meta).</p>
+<h2 data-t="h_share">Delen met anderen</h2>
+<p data-t="p_share">Wij verkopen uw gegevens niet. Wij delen ze alleen met partijen die wij nodig hebben om onze dienst te leveren, zoals onze e-mailaanbieder en, indien nodig, onze boekhouder. Berichten via WhatsApp lopen via WhatsApp (Meta).</p>
 
-<h2>Hoe lang bewaren wij uw gegevens?</h2>
-<p>Wij bewaren gegevens niet langer dan nodig is. Gegevens die wij wettelijk moeten bewaren, zoals facturen, bewaren wij zeven jaar.</p>
+<h2 data-t="h_keep">Hoe lang bewaren wij uw gegevens?</h2>
+<p data-t="p_keep">Wij bewaren gegevens niet langer dan nodig is. Gegevens die wij wettelijk moeten bewaren, zoals facturen, bewaren wij zeven jaar.</p>
 
-<h2>Uw rechten</h2>
-<p>U heeft het recht om uw gegevens in te zien, te laten corrigeren of te laten verwijderen, en bezwaar te maken tegen de verwerking. Stuur hiervoor een e-mail naar <a href="mailto:info@mikhovych.nl">info@mikhovych.nl</a>. Heeft u een klacht? Dan kunt u die indienen bij de Autoriteit Persoonsgegevens.</p>
-</main></body></html>
+<h2 data-t="h_rights">Uw rechten</h2>
+<p data-t="p_rights">U heeft het recht om uw gegevens in te zien, te laten corrigeren of te laten verwijderen, en bezwaar te maken tegen de verwerking. Stuur hiervoor een e-mail naar <a href="mailto:info@mikhovych.nl">info@mikhovych.nl</a>. Heeft u een klacht? Dan kunt u die indienen bij de Autoriteit Persoonsgegevens.</p>
+</main>
+<script>
+(function(){
+  var NL={"title": "Privacybeleid | MIKHOVYCH Bouwbedrijf", "back": "&larr; Terug naar de website", "h1": "Privacybeleid", "upd": "Laatst bijgewerkt: 3 december 2026", "h_who": "Wie wij zijn", "p_who": "MIKHOVYCH Bouwbedrijf, KVK-nummer 99874083, BTW-nummer NL005418110B50. E-mail: <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>, telefoon: <a href=\"tel:+31616097108\">+31 6 16 09 71 08</a>.", "h_data": "Welke gegevens verwerken wij?", "p_data": "Onze website heeft geen formulieren, geen inlogmogelijkheid en gebruikt geen advertentie- of trackingcookies. Wij verwerken alleen gegevens die u zelf aan ons geeft wanneer u contact opneemt per telefoon, e-mail of WhatsApp, zoals uw naam, telefoonnummer, e-mailadres, adres van het project en de inhoud van uw bericht.", "h_use": "Waarvoor gebruiken wij uw gegevens?", "l1": "Om uw vraag te beantwoorden en een afspraak te maken.", "l2": "Om een offerte op te stellen en het werk uit te voeren.", "l3": "Om onze administratie te voeren en aan wettelijke verplichtingen te voldoen.", "p_basis": "De grondslag is het uitvoeren van een overeenkomst of het beantwoorden van uw verzoek om een offerte, en ons gerechtvaardigd belang om zakelijk te communiceren.", "h_site": "Gegevens op de website", "s1": "<b>Taalkeuze.</b> Uw gekozen taal slaan wij alleen op in uw eigen browser (localStorage), zodat de website uw keuze onthoudt. Deze informatie verlaat uw apparaat niet.", "s2": "<b>Lettertypen.</b> De website laadt lettertypen van Google Fonts. Daarbij kan uw IP-adres aan Google worden doorgegeven.", "s3": "<b>Hosting.</b> Onze hostingpartij kan technische gegevens zoals uw IP-adres tijdelijk in serverlogs bewaren voor beveiliging en beheer.", "h_share": "Delen met anderen", "p_share": "Wij verkopen uw gegevens niet. Wij delen ze alleen met partijen die wij nodig hebben om onze dienst te leveren, zoals onze e-mailaanbieder en, indien nodig, onze boekhouder. Berichten via WhatsApp lopen via WhatsApp (Meta).", "h_keep": "Hoe lang bewaren wij uw gegevens?", "p_keep": "Wij bewaren gegevens niet langer dan nodig is. Gegevens die wij wettelijk moeten bewaren, zoals facturen, bewaren wij zeven jaar.", "h_rights": "Uw rechten", "p_rights": "U heeft het recht om uw gegevens in te zien, te laten corrigeren of te laten verwijderen, en bezwaar te maken tegen de verwerking. Stuur hiervoor een e-mail naar <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>. Heeft u een klacht? Dan kunt u die indienen bij de Autoriteit Persoonsgegevens."};
+  var T={"en": {"title": "Privacy policy | MIKHOVYCH Bouwbedrijf", "back": "&larr; Back to the website", "h1": "Privacy policy", "upd": "Last updated: 3 December 2026", "h_who": "Who we are", "p_who": "MIKHOVYCH Bouwbedrijf, Chamber of Commerce (KVK) number 99874083, VAT number NL005418110B50. E-mail: <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>, phone: <a href=\"tel:+31616097108\">+31 6 16 09 71 08</a>.", "h_data": "What data do we process?", "p_data": "Our website has no forms, no login and uses no advertising or tracking cookies. We only process data that you give us yourself when you contact us by phone, e-mail or WhatsApp, such as your name, phone number, e-mail address, the address of the project and the content of your message.", "h_use": "What do we use your data for?", "l1": "To answer your question and to make an appointment.", "l2": "To prepare a quote and carry out the work.", "l3": "To keep our administration and to comply with legal obligations.", "p_basis": "The legal basis is the performance of a contract or answering your request for a quote, and our legitimate interest in communicating for business purposes.", "h_site": "Data on the website", "s1": "<b>Language choice.</b> We store your chosen language only in your own browser (localStorage), so that the website remembers your choice. This information does not leave your device.", "s2": "<b>Fonts.</b> The website loads fonts from Google Fonts. In doing so, your IP address may be passed on to Google.", "s3": "<b>Hosting.</b> Our hosting provider may temporarily keep technical data such as your IP address in server logs for security and management.", "h_share": "Sharing with others", "p_share": "We do not sell your data. We only share it with parties we need to provide our service, such as our e-mail provider and, if necessary, our accountant. Messages via WhatsApp go through WhatsApp (Meta).", "h_keep": "How long do we keep your data?", "p_keep": "We do not keep data longer than necessary. Data that we are legally required to keep, such as invoices, is kept for seven years.", "h_rights": "Your rights", "p_rights": "You have the right to access, correct or delete your data, and to object to its processing. To do so, send an e-mail to <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>. Do you have a complaint? You can file it with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)."}, "uk": {"title": "Політика конфіденційності | MIKHOVYCH Bouwbedrijf", "back": "&larr; Назад на сайт", "h1": "Політика конфіденційності", "upd": "Востаннє оновлено: 3 грудня 2026", "h_who": "Хто ми", "p_who": "MIKHOVYCH Bouwbedrijf, номер KVK 99874083, ПДВ-номер NL005418110B50. E-mail: <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>, телефон: <a href=\"tel:+31616097108\">+31 6 16 09 71 08</a>.", "h_data": "Які дані ми обробляємо?", "p_data": "На нашому сайті немає форм і входу в акаунт, ми не використовуємо рекламних чи відстежувальних файлів cookie. Ми обробляємо лише ті дані, які ви самі повідомляєте, коли звертаєтеся до нас телефоном, електронною поштою або через WhatsApp: ім’я, номер телефону, адресу електронної пошти, адресу проєкту та зміст вашого повідомлення.", "h_use": "Навіщо ми використовуємо ваші дані?", "l1": "Щоб відповісти на ваше запитання та домовитися про зустріч.", "l2": "Щоб підготувати пропозицію (оферту) і виконати роботу.", "l3": "Щоб вести бухгалтерію та виконувати вимоги закону.", "p_basis": "Підставою є виконання договору або відповідь на ваш запит щодо пропозиції, а також наш законний інтерес у діловому спілкуванні.", "h_site": "Дані на сайті", "s1": "<b>Вибір мови.</b> Обрану мову ми зберігаємо лише у вашому браузері (localStorage), щоб сайт пам’ятав ваш вибір. Ця інформація не залишає ваш пристрій.", "s2": "<b>Шрифти.</b> Сайт завантажує шрифти з Google Fonts. При цьому ваша IP-адреса може передаватися Google.", "s3": "<b>Хостинг.</b> Наш хостинг-провайдер може тимчасово зберігати технічні дані, як-от вашу IP-адресу, у журналах сервера для безпеки та адміністрування.", "h_share": "Передача іншим особам", "p_share": "Ми не продаємо ваші дані. Ми передаємо їх лише тим, без кого не можемо надавати послуги, наприклад постачальнику електронної пошти та, за потреби, бухгалтеру. Повідомлення через WhatsApp проходять через WhatsApp (Meta).", "h_keep": "Як довго ми зберігаємо ваші дані?", "p_keep": "Ми не зберігаємо дані довше, ніж потрібно. Дані, які ми зобов’язані зберігати за законом, наприклад рахунки, зберігаються сім років.", "h_rights": "Ваші права", "p_rights": "Ви маєте право переглядати свої дані, вимагати їх виправлення або видалення та заперечувати проти їх обробки. Для цього напишіть на <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>. Маєте скаргу? Її можна подати до Нідерландського органу із захисту персональних даних (Autoriteit Persoonsgegevens)."}, "ru": {"title": "Политика конфиденциальности | MIKHOVYCH Bouwbedrijf", "back": "&larr; Назад на сайт", "h1": "Политика конфиденциальности", "upd": "Последнее обновление: 3 декабря 2026", "h_who": "Кто мы", "p_who": "MIKHOVYCH Bouwbedrijf, номер KVK 99874083, номер НДС NL005418110B50. E-mail: <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>, телефон: <a href=\"tel:+31616097108\">+31 6 16 09 71 08</a>.", "h_data": "Какие данные мы обрабатываем?", "p_data": "На нашем сайте нет форм и входа в аккаунт, мы не используем рекламные или отслеживающие файлы cookie. Мы обрабатываем только те данные, которые вы сами сообщаете, когда обращаетесь к нам по телефону, электронной почте или через WhatsApp: имя, номер телефона, адрес электронной почты, адрес проекта и содержание вашего сообщения.", "h_use": "Для чего мы используем ваши данные?", "l1": "Чтобы ответить на ваш вопрос и договориться о встрече.", "l2": "Чтобы подготовить предложение (оферту) и выполнить работу.", "l3": "Чтобы вести бухгалтерию и выполнять требования закона.", "p_basis": "Основанием является исполнение договора или ответ на ваш запрос о предложении, а также наш законный интерес в деловом общении.", "h_site": "Данные на сайте", "s1": "<b>Выбор языка.</b> Выбранный язык мы сохраняем только в вашем браузере (localStorage), чтобы сайт запомнил ваш выбор. Эта информация не покидает ваше устройство.", "s2": "<b>Шрифты.</b> Сайт загружает шрифты из Google Fonts. При этом ваш IP-адрес может передаваться Google.", "s3": "<b>Хостинг.</b> Наш хостинг-провайдер может временно хранить технические данные, например ваш IP-адрес, в журналах сервера для безопасности и администрирования.", "h_share": "Передача другим лицам", "p_share": "Мы не продаём ваши данные. Мы передаём их только тем, без кого не можем оказывать услуги, например поставщику электронной почты и, при необходимости, бухгалтеру. Сообщения через WhatsApp проходят через WhatsApp (Meta).", "h_keep": "Как долго мы храним ваши данные?", "p_keep": "Мы не храним данные дольше, чем нужно. Данные, которые мы обязаны хранить по закону, например счета, хранятся семь лет.", "h_rights": "Ваши права", "p_rights": "Вы имеете право просматривать свои данные, требовать их исправления или удаления и возражать против их обработки. Для этого напишите на <a href=\"mailto:info@mikhovych.nl\">info@mikhovych.nl</a>. Есть жалоба? Её можно подать в Нидерландский орган по защите персональных данных (Autoriteit Persoonsgegevens)."}};
+  T.nl=NL;
+  function apply(l){
+    var d=T[l]||NL;
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-t]').forEach(function(e){var v=d[e.getAttribute('data-t')];if(v!=null)e.innerHTML=v});
+    document.title=d.title;
+    document.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+  }
+  var s='nl';try{s=localStorage.getItem('lang')||'nl'}catch(e){}
+  if(!T[s])s='nl';
+  apply(s);
+  document.querySelectorAll('.lg button').forEach(function(b){b.addEventListener('click',function(){try{localStorage.setItem('lang',b.dataset.l)}catch(e){};apply(b.dataset.l)})});
+})();
+</script>
+</body></html>
