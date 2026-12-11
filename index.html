@@ -449,17 +449,6 @@ header.top .logo img{height:50px}
       </div>
     </section>
 
-    <section id="zakelijk">
-      <h2>Zakelijk</h2>
-      <p class="zk-lead">Naast particulieren werken wij ook voor zakelijke opdrachtgevers. Volledig verzekerd, met een duidelijke offerte en nette oplevering.</p>
-      <div class="svc">
-        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5"/><path d="M9 10h.01M15 10h.01M9 13h.01M15 13h.01"/></svg><h3>VvE en vastgoedbeheer</h3><p>Onderhoud en renovatie van gemeenschappelijke ruimtes, gevels, daken en buitenruimtes, volgens een vooraf afgesproken offerte.</p></div>
-        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Schadeherstel</h3><p>Herstel na water-, storm- of brandschade. Wij maken een duidelijke offerte die u kunt voorleggen aan uw verzekeraar.</p></div>
-        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.500" width="16" height="17" rx="1"/><path d="M8 8h2M14 8h2M8 12h2M14 12h2"/><path d="M10 20.500v-4h4v4"/></svg><h3>Bedrijven en bedrijfspanden</h3><p>Verbouwing en onderhoud van kantoren, winkels en bedrijfspanden, met één vast aanspreekpunt.</p></div>
-      </div>
-      <p class="zk-cta"><a class="btn zwa" href="https://wa.me/31616097108" target="_blank" rel="noopener">Zakelijke offerte aanvragen</a></p>
-    </section>
-
     <section id="ons-werk">
       <h2>Ons werk</h2>
       <div class="gal">
@@ -476,6 +465,17 @@ header.top .logo img{height:50px}
 <figure><img src="assets/img-13.jpg" alt="Natuurlijk gras: Situatie vooraf" loading="lazy" width="960" height="1280" style="object-position:50% 60%"><figcaption><b>Natuurlijk gras</b><span>Situatie vooraf</span></figcaption></figure>
       </div>
       <div class="gal-actions"><button type="button" class="gal-btn" data-dir="-1" aria-label="Vorige foto">‹</button><button type="button" class="gal-btn" data-dir="1" aria-label="Volgende foto">›</button></div>
+    </section>
+
+    <section id="zakelijk">
+      <h2>Zakelijk</h2>
+      <p class="zk-lead">Naast particulieren werken wij ook voor zakelijke opdrachtgevers. Volledig verzekerd, met een duidelijke offerte en nette oplevering.</p>
+      <div class="svc">
+        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5"/><path d="M9 10h.01M15 10h.01M9 13h.01M15 13h.01"/></svg><h3>VvE en vastgoedbeheer</h3><p>Onderhoud en renovatie van gemeenschappelijke ruimtes, gevels, daken en buitenruimtes, volgens een vooraf afgesproken offerte.</p></div>
+        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Schadeherstel</h3><p>Herstel na water-, storm- of brandschade. Wij maken een duidelijke offerte die u kunt voorleggen aan uw verzekeraar.</p></div>
+        <div class="svc-c"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.500" width="16" height="17" rx="1"/><path d="M8 8h2M14 8h2M8 12h2M14 12h2"/><path d="M10 20.500v-4h4v4"/></svg><h3>Bedrijven en bedrijfspanden</h3><p>Verbouwing en onderhoud van kantoren, winkels en bedrijfspanden, met één vast aanspreekpunt.</p></div>
+      </div>
+      <p class="zk-cta"><a class="btn zwa" href="https://wa.me/31616097108" target="_blank" rel="noopener">Zakelijke offerte aanvragen</a></p>
     </section>
 
     <section id="werkwijze">
@@ -775,7 +775,7 @@ document.querySelectorAll('.rv-btn').forEach(function(b){
 <script>
 (function(){
   if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))return;
-  var q='#over-ons h2,#over-ons .owner,#over-ons .lead,#over-ons .row,#diensten h2,#diensten .svc-c,#zakelijk h2,#zakelijk .zk-lead,#zakelijk .svc-c,#zakelijk .zk-cta,#ons-werk h2,#ons-werk .gal-actions,#werkwijze h2,#werkwijze li,#reviews h2,#kontakt .contact>*,.split .half';
+  var q='#over-ons h2,#over-ons .owner,#over-ons .lead,#over-ons .row,#diensten h2,#diensten .svc-c,#ons-werk h2,#ons-werk .gal-actions,#zakelijk h2,#zakelijk .zk-lead,#zakelijk .svc-c,#zakelijk .zk-cta,#werkwijze h2,#werkwijze li,#reviews h2,#kontakt .contact>*,.split .half';
   var els=[].slice.call(document.querySelectorAll(q));
   var groups=new Map();
   els.forEach(function(el){
